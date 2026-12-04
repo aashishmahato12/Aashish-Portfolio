@@ -1,0 +1,12 @@
+.savari-team{grid-column:1/-1;min-width:0;padding:28px;background:#f6f6f3;border-radius:18px;color:#111}
+.savari-team h3{margin:0;font:500 24px/1.2 'Manrope',sans-serif;letter-spacing:-.04em}
+.savari-team h3>span{color:#e34530}
+.savari-team .savari-team-intro{margin:8px 0 24px;color:#666;font-size:14px;line-height:1.6}
+.savari-team ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;padding:0;list-style:none}
+.savari-team li{display:flex;align-items:center;gap:14px;min-width:0}
+.savari-team li img{flex:0 0 64px;width:64px;height:64px;object-fit:cover;object-position:center 30%;border-radius:50%;background:#fff}
+.savari-team li div{min-width:0}
+.savari-team li strong{display:block;font-size:14px;font-weight:600;line-height:1.5}
+.savari-team li span{display:block;margin-top:4px;color:#666;font-size:12px;line-height:1.6}
+.motion-project-gallery>.savari-team{padding:0;background:none}
+@media(max-width:700px){.savari-team{padding:24px 18px}.savari-team ul{grid-template-columns:1fr;gap:20px}}

@@ -7,6 +7,12 @@ const brand = '/media/branding';
 const design = '/media/design';
 const logo = '/media/logos';
 
+export const savariCollaborators = [
+  { name: 'Aashish Mahato', role: 'UI design & video production', photo: `${photo}/tree-final-18-small.webp` },
+  { name: 'Prabesh Shrestha', role: 'Development', photo: `${photo}/prabesh-shrestha.webp` },
+  { name: 'Biraj Sharma', role: 'Project management', photo: `${photo}/biraj-sharma-small.webp` },
+];
+
 export const heroReel = {
   id: 'showreel',
   type: 'video',

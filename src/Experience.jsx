@@ -29,6 +29,7 @@ import { Button as AnimatedButton } from './components/animate-ui/components/but
 import HandwrittenText from './HandwrittenText.jsx';
 import ParallaxChapters from './ParallaxChapters.jsx';
 import { collaborators, featuredProjects, filmProjects, galleryMedia, heroReel, webProjects } from './portfolio-data.js';
+import SavariCollaborators from './SavariCollaborators.jsx';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -416,6 +417,7 @@ function WorkMediaGallery({ skill }) {
   return <div className={`work-masonry-gallery${items.length === 1 ? ' work-masonry-single' : ''}${skill.id === 'motion' ? ' motion-project-gallery' : ''}`} ref={galleryRef}>
     {skill.id === 'motion' && <aside className="motion-client-story"><span className="experience-eyebrow">MADE FOR</span><ResponsiveImage src="/media/logos/savari.webp" alt="Savari" width="240" height="100" loading="lazy" /><h3>Savari.<br />In motion<span>.</span></h3><p>A promotional product video for Savari, bringing its digital licence experience to life through animation.</p><div className="motion-project-tags"><span>Product animation</span><span>Motion design</span><span>Editing</span></div><p className="motion-watch-hint">Preview plays silently. Open the video for sound and playback controls.</p></aside>}
     <div className="work-project-media"><Masonry autoplayVideos={skill.id === 'motion'} items={items} maxColumns={3} paused={Boolean(selected)} renderVisual={workMasonryVisual} renderDetails={workMasonryDetails} onOpen={(item, trigger) => { triggerRef.current = trigger; setSelected(item); }} /></div>
+    {['motion', 'digital'].includes(skill.id) && <SavariCollaborators />}
     {selected && <div className="work-media-lightbox" ref={dialogRef} role="dialog" aria-modal="true" aria-label={selected.title} onMouseDown={event => { if (event.target === event.currentTarget) setSelected(null); }}>
       <button className="work-media-close" type="button" onClick={() => setSelected(null)} aria-label="Close preview">CLOSE ×</button>
       <div className="work-media-preview">
